@@ -95,7 +95,7 @@
     "markdown-it": "^13.0.1",
     "natural": "^7.1.0",
     "node-fetch": "^3.3.2",
-    "nodemailer": "^6.9.13",
+    "nodemailer": "^8.0.4",
     "openai": "^4.100.0",
     "pg": "^8.13.1",
     "puppeteer": "18.2.1",
@@ -111,7 +111,7 @@
     "unique-names-generator": "^4.7.1",
     "viem": "^2.21.40",
     "web-push": "^3.6.7",
-    "yaml": "^2.4.5",
+    "yaml": "^2.8.3",
     "zod": "^3.23.8"
   },
   "devDependencies": {
